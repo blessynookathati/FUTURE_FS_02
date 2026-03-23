@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+input, textarea, select {
+  margin: 5px 0;
+  padding: 8px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+div {
+  border-radius: 8px;
+}
